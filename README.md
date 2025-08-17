@@ -1,5 +1,7 @@
 [![MseeP.ai Security Assessment Badge](https://mseep.net/pr/inhiblabcore-mcp-image-compression-badge.png)](https://mseep.ai/app/inhiblabcore-mcp-image-compression)
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/InhiblabCore/mcp-image-compression)](https://archestra.ai/mcp-catalog/inhiblabcore__mcp-image-compression)
+
 # mcp-image-compression
 
 ## Project Overview
