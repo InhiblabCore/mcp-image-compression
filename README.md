@@ -14,6 +14,10 @@ mcp-image-compression is a high-performance image compression microservice based
 - **Batch processing**: Support parallel compression of multiple images for improved efficiency
 - **Quality control**: Customizable compression quality to balance file size and visual quality
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/inhiblabcore-mcp-image-compression).
+
 ## TOOLS
 
 1. `image_compression`
